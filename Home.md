@@ -5,10 +5,23 @@ All screenshots are made with Firefox (Menu -> Developer -> Responsive Design / 
 <table style="width:100%"><tr>
 <td><img src="https://github.com/ska-la/4VLC/wiki/welcome.jpg" alt="Welcome window" style="width:90%" align="center"></td>
 <td><img src="https://github.com/ska-la/4VLC/wiki/browser.jpg" alt="In browser tree" style="width:90%" align="center"></td>
+<td><img src="https://github.com/ska-la/4VLC/wiki/task_name.jpg" alt="Setup task" style="width:90%" align="center"></td>
 </tr></table>
 ---
-![file 1](browser.jpg)
-[asdf](welcome.jpg)
+<table style="width:100%"><tr>
+<td><img src="https://github.com/ska-la/4VLC/wiki/item-1-looped.jpg" alt="looped task" style="width:90%" align="center"></td>
+<td><img src="https://github.com/ska-la/4VLC/wiki/item-1.jpg" alt="unlooped task" style="width:90%" align="center"></td>
+<td><img src="https://github.com/ska-la/4VLC/wiki/task_name-2.jpg" alt="task exists" style="width:90%" align="center"></td>
+</tr></table>
 ---
-
-![file here](../welcome.jpg)![another file](../browser.jpg)
+<table style="width:100%"><tr>
+<td><img src="https://github.com/ska-la/4VLC/wiki/edit_SAP.jpg" alt="edit_SAP" style="width:90%" align="center"></td>
+<td><img src="https://github.com/ska-la/4VLC/wiki/play.jpg" alt="play stream" style="width:90%" align="center"></td>
+<td><img src="https://github.com/ska-la/4VLC/wiki/pause.jpg" alt="pause stream" style="width:90%" align="center"></td>
+</tr></table>
+---
+<table style="width:100%"><tr>
+<td><img src="https://github.com/ska-la/4VLC/wiki/cmd.jpg" alt="cmd" style="width:100%" align="center"></td></tr><tr>
+<td><img src="https://github.com/ska-la/4VLC/wiki/cmd-2.jpg" alt="cmd-2" style="width:100%" align="center"></td>
+</tr></table>
+---
