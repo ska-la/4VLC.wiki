@@ -8,6 +8,7 @@ All screenshots are made with Firefox (Menu -> Developer -> Responsive Design / 
 </tr></table>
 ---
 ![file 1](browser.jpg)
+[asdf](welcome.jpg)
 ---
 
 ![file here](../welcome.jpg)![another file](../browser.jpg)
