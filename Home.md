@@ -36,14 +36,26 @@ Use "Edit SAP" button to provide more substantial name of the task. You will see
 </tr></table>
 ---
 
-After button "Play" is pressed you will get three options: Pause, Resume and Stop. "Pause" suspends current file, "Resume" continue plays current file and "Stop" returns you back to previous screen and you can play task again from begin.
+After button "Play" is pressed you will get three options: Pause, Resume and Stop. "Pause" suspends current file, "Resume" continue plays current file and "Stop" returns you back to previous screen and you can play task again from begin. Progress bar and time are refreshed within 3 seconds gap.
 
 <table style="width:100%"><tr>
 <td><img src="https://github.com/ska-la/4VLC/wiki/pause.jpg" alt="pause stream" style="width:90%" align="center"></td>
 </tr></table>
 ---
+
+Under Unix/Linux you can control what's happened with shell:
+```
+cvlc -I http --http-password xxxxxxxx --extraintf rc
+...
+vlm
+>
+```
+
 <table style="width:100%"><tr>
 <td><img src="https://github.com/ska-la/4VLC/wiki/cmd.jpg" alt="cmd" style="width:90%" align="center"></td></tr><tr>
 <td><img src="https://github.com/ska-la/4VLC/wiki/cmd-2.jpg" alt="cmd-2" style="width:90%" align="center"></td>
 </tr></table>
 ---
+
+Under "windo" it's possible also, but more restricted.
+
