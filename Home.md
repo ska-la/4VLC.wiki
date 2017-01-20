@@ -1,14 +1,18 @@
 #User Guide.#
 
-*All screenshots are made with Firefox (Menu -> Developer -> Responsive Design / Ctrl+Shift+M), but on your mobile device it will looks like same. NOTE! Everywhere you use SINGLE CLICK (NOT DOUBLE!)*
+*All screenshots are made with Firefox (Menu -> Developer -> Responsive Design / Ctrl+Shift+M), but on your mobile device it will looks like same. NOTE! If you test it with mouse use SINGLE CLICK (NOT DOUBLE!) everywhere like TOUCH on mobile device.*
 
-After you clicked on blue button "Select File" you can wander through your file system. Choose **ONLY .MPEG, .MPG, .MP4, .MOV** files. Provide unique name for a stream (further Task) when you be asked. It's needed to distinguish each Task from others.
+After you clicked on blue button "Select File" you can wander through your file system. Choose **ONLY .MPEG, .MPG, .MP4, .MOV** files. Provide unique name for a new stream (further "Task") when you be asked. It's needed to distinguish each task from others.
 
 <table style="width:100%"><tr>
 <td><img src="https://github.com/ska-la/4VLC/wiki/welcome.jpg" alt="Welcome window" style="width:90%" align="center"></td>
 <td><img src="https://github.com/ska-la/4VLC/wiki/browser.jpg" alt="In browser tree" style="width:90%" align="center"></td>
 </tr></table>
 ---
+
+Default name for task: Test. Input any your prefer. All new tasks are opened side-by-side main window where you select files for streaming. By default task is looped. You can change it using checkbox.
+
+
 <table style="width:100%"><tr>
 <td><img src="https://github.com/ska-la/4VLC/wiki/task_name.jpg" alt="Setup task" style="width:90%" align="center"></td>
 <td><img src="https://github.com/ska-la/4VLC/wiki/item-1-looped.jpg" alt="looped task" style="width:90%" align="center"></td>
