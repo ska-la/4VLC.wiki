@@ -28,13 +28,16 @@ When you select existed task already, then you will be prompted to add the file 
 </tr></table>
 ---
 
-Use "Edit SAP" button to provide more substantial name of the task. You will see it into SAP list (VLC's menu View -> Playlist -> Network(SAP). Button "Delete" removes the task without any warnings.
+Use "Edit SAP" button to provide more substantial name of the task. You will see it into SAP list (VLC's menu View -> Playlist -> Network(SAP). If your favorite player doesn't support SAP you can try input next address: "rtp://224.2.0.XXX:1234" or same with "udp://" prefix. It's suitable only for players which support multicast broadcasting. Button "Delete" removes the task without any warnings.
 
 <table style="width:100%"><tr>
 <td><img src="https://github.com/ska-la/4VLC/wiki/edit_SAP.jpg" alt="edit_SAP" style="width:90%" align="center"></td>
 <td><img src="https://github.com/ska-la/4VLC/wiki/play.jpg" alt="play stream" style="width:90%" align="center"></td>
 </tr></table>
 ---
+
+After button "Play" is pressed you will get three options: Pause, Resume and Stop. "Pause" suspends current file, "Resume" continue plays current file and "Stop" returns you back to previous screen and you can play task again from begin.
+
 <table style="width:100%"><tr>
 <td><img src="https://github.com/ska-la/4VLC/wiki/pause.jpg" alt="pause stream" style="width:90%" align="center"></td>
 </tr></table>
