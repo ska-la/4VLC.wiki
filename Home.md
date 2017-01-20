@@ -12,7 +12,7 @@ After you clicked on blue button "Select File" you can wander through your file 
 </tr></table>
 ---
 
-Default name for task: Test. Input any your prefer. All new tasks are opened side-by-side main window where you select files for streaming. Tab name and task name are same. By default task is looped. You can change it using checkbox.
+Default name for task: Test. Input any your prefer. All new tasks are opened side-by-side main window where you select files for streaming. Tab name and task name are same. By default task is looped. You can change it using a checkbox.
 
 <table style="width:100%"><tr>
 <td><img src="https://github.com/ska-la/4VLC/wiki/task_name.jpg" alt="Setup task" style="width:90%" align="center"></td>
@@ -20,7 +20,7 @@ Default name for task: Test. Input any your prefer. All new tasks are opened sid
 </tr></table>
 ---
 
-When you select existed task already, then you will be prompted to add the file to the task or cancel it when mistake. So you can place some files into a single task and these will be played one after other.
+When you select existed task already, then you will be prompted to add the file to the task or cancel it when mistake. So you can place some files into a single task and these will be played one after other. Destination multicast IP address is auto-incremental in last byte (range: 224.2.0.2 - 254) and dst port is persistent: 1234. Therefore you can use multiple tasks at once.
 
 <table style="width:100%"><tr>
 <td><img src="https://github.com/ska-la/4VLC/wiki/item-1.jpg" alt="unlooped task" style="width:90%" align="center"></td>
