@@ -14,7 +14,6 @@ After you clicked on blue button "Select File" you can wander through your file 
 
 Default name for task: Test. Input any your prefer. All new tasks are opened side-by-side main window where you select files for streaming. Tab name and task name are same. By default task is looped. You can change it using checkbox.
 
-
 <table style="width:100%"><tr>
 <td><img src="https://github.com/ska-la/4VLC/wiki/task_name.jpg" alt="Setup task" style="width:90%" align="center"></td>
 <td><img src="https://github.com/ska-la/4VLC/wiki/item-1-looped.jpg" alt="looped task" style="width:90%" align="center"></td>
@@ -28,6 +27,9 @@ When you select existed task already, then you will be prompted to add the file 
 <td><img src="https://github.com/ska-la/4VLC/wiki/task_name-2.jpg" alt="task exists" style="width:90%" align="center"></td>
 </tr></table>
 ---
+
+Use "Edit SAP" button to provide more substantial name of the task. You will see it into SAP list (VLC's menu View -> Playlist -> Network(SAP). Button "Delete" removes the task without any warnings.
+
 <table style="width:100%"><tr>
 <td><img src="https://github.com/ska-la/4VLC/wiki/edit_SAP.jpg" alt="edit_SAP" style="width:90%" align="center"></td>
 <td><img src="https://github.com/ska-la/4VLC/wiki/play.jpg" alt="play stream" style="width:90%" align="center"></td>
