@@ -20,6 +20,9 @@ Default name for task: Test. Input any your prefer. All new tasks are opened sid
 <td><img src="https://github.com/ska-la/4VLC/wiki/item-1-looped.jpg" alt="looped task" style="width:90%" align="center"></td>
 </tr></table>
 ---
+
+When you select existed task already, then you will be prompted to add the file to the task or cancel it when mistake. So you can place some files into a single task and these will be played one after other.
+
 <table style="width:100%"><tr>
 <td><img src="https://github.com/ska-la/4VLC/wiki/item-1.jpg" alt="unlooped task" style="width:90%" align="center"></td>
 <td><img src="https://github.com/ska-la/4VLC/wiki/task_name-2.jpg" alt="task exists" style="width:90%" align="center"></td>
