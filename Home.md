@@ -4,7 +4,7 @@
 
 ---
 
-After you clicked on blue button "Select File" you can wander through your file system. It's not a File Browser. Main purpose to transfer to a folder with needed files. Under "windo" you cann't change disk (C: -> D: and vice versa), as result, you can select only files where user accounts reside. Choose **ONLY .MPEG, .MPG, .MP4, .MOV** files. Provide unique name for a new stream (further "Task") when you be asked. It's needed to distinguish each task from others.
+After you clicked on blue button "Select File" you can wander through your file system. It's not a File Browser. Main purpose to transfer to a folder with needed files. Under "windo" you cann't change disk (C: -> D: and vice versa), as result, you can select only files where user accounts reside. Choose **ONLY .MPEG, .MPG, .MP4, .MOV, .VOB** files. PS/TS opts are accepted, but it's possible (seldom) to collide with unsupported an audio/video stream into these files. Provide unique name for a new stream (further "Task") when you be asked. It's needed to distinguish each task from others.
 
 <table style="width:100%"><tr>
 <td><img src="https://github.com/ska-la/4VLC/wiki/welcome.jpg" alt="Welcome window" style="width:90%" align="center"></td>
@@ -40,7 +40,11 @@ After button "Play" is pressed you will get three options: Pause, Resume and Sto
 
 <table style="width:100%"><tr>
 <td><img src="https://github.com/ska-la/4VLC/wiki/pause.jpg" alt="pause stream" style="width:90%" align="center"></td>
+<td><img src="https://github.com/ska-la/4VLC/wiki/tasks.jpg" alt="pause stream" style="width:90%" align="center"></td>
 </tr></table>
+
+If you lost connection with VLC's http-server (your mobile device discharged) or accidentally closed a task tab, you always can restore task tab through 'Tasks' tab on main screen after reconnection. Task list is refreshed every 5 seconds.
+
 ---
 
 Under Unix/Linux you can control what's happened with shell:
