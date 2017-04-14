@@ -1,4 +1,4 @@
-#User Guide.#
+##User Guide.
 
 *All screenshots are made with Firefox (Menu -> Developer -> Responsive Design / Ctrl+Shift+M, size: 320x480), but on your mobile device it will looks like same. NOTE! If you test it with mouse use SINGLE CLICK (NOT DOUBLE!) everywhere like TOUCH on mobile device.*
 
