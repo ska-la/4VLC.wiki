@@ -4,7 +4,7 @@
 
 ---
 
-After you clicked on blue button "Select File" you can wander through your file system. It's not a File Browser. Main purpose to transfer to a folder with needed files. Under "windo" you cann't change disk (C: -> D: and vice versa), as result, you can select only files where user accounts reside. Choose **ONLY .MPEG, .MPG, .MP4, .MOV, .VOB and .[MKV](http://jell.yfish.us/)** (not HEVC/H265) files. PS/TS opts are accepted, but it's possible (seldom) to collide with unsupported an audio/video stream into these files. Provide unique name for a new stream (further "Task") when you be asked. It's needed to distinguish each task from others.
+After you clicked on blue button "Select File" you can wander through your file system. It's not a File Browser. Main purpose to transfer to a folder with needed files. Under "windo" you cann't change disk (C: -> D: and vice versa), as result, you can select only files where user accounts reside. Choose **ONLY .MPEG, .MPG, .MP4, .MOV, .VOB and [.MKV](http://jell.yfish.us/)** (not HEVC/H265) files. PS/TS opts are accepted, but it's possible (seldom) to collide with unsupported an audio/video stream into these files. Provide unique name for a new stream (further "Task") when you be asked. It's needed to distinguish each task from others.
 
 <table style="width:100%"><tr>
 <td><img src="https://github.com/ska-la/4VLC/wiki/welcome.jpg" alt="Welcome window" style="width:90%" align="center"></td>
@@ -36,14 +36,14 @@ Use "Edit SAP" button to provide more substantial name of the task. You will see
 </tr></table>
 ---
 
-After button "Play" is pressed you will get three options: Pause, Resume and Stop. "Pause" suspends current file, "Resume" continue plays current file and "Stop" returns you back to previous screen and you can play task again from begin. Progress bar and time are refreshed within 3 seconds gap. Also you can press Progress bar (click/tap) to adjust a playback current position - same as VLM's seek +-percentage control command.
+After button "Play" is pressed you will get five options: Pause, Resume, Stop, Previous and Next. "Pause" suspends current file, "Resume" continue plays current file and "Stop" returns you back to previous screen and you can play task again from begin. Progress bar and time are refreshed within 3 seconds gap. Also you can press Progress bar (click/tap) to adjust a playback current position - same as VLM's seek +-percentage control command.
 
 <table style="width:100%"><tr>
 <td><img src="https://github.com/ska-la/4VLC/wiki/pause.jpg" alt="pause stream" style="width:90%" align="center"></td>
 <td><img src="https://github.com/ska-la/4VLC/wiki/tasks.jpg" alt="pause stream" style="width:90%" align="center"></td>
 </tr></table>
 
-If you lost connection with VLC's http-server (your mobile device discharged) or accidentally closed a task tab, you always can restore task tab through 'Tasks' tab on main screen after reconnection. Task list is refreshed every 5 seconds.
+Prev/Next switch between a stream's files if ones more than one. If you lost connection with VLC's http-server (your mobile device discharged) or accidentally closed a task tab, you always can restore task tab through 'Tasks' tab on main screen after reconnection. Task list is refreshed every 5 seconds.
 
 ---
 
