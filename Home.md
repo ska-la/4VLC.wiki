@@ -12,7 +12,7 @@ After you clicked on blue button "Select File" you can wander through your file 
 </tr></table>
 ---
 
-Default name for task: Test. Input any your prefer. DON'T USE next characters in tasks's name: \< \\ & \<space\> = # ' " %. All new tasks are opened side-by-side main window where you select files for streaming. Tab name and task name are same. By default task is looped. You can change it using a checkbox.
+Default name for task: Test. Input any your prefer. DON'T USE next characters in tasks's name: \< \\ & \<space\> = # ' " %. APPROVED characters are: ! ? . , : ; ~ ` ^ \> ( [ { ) ] } - _ / @ + | * $. All new tasks are opened side-by-side main window where you select files for streaming. Tab name and task name are same. By default task is looped. You can change it using a checkbox.
 
 <table style="width:100%"><tr>
 <td><img src="https://github.com/ska-la/4VLC/wiki/task_name.jpg" alt="Setup task" style="width:90%" align="center"></td>
